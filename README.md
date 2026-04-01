@@ -1,6 +1,6 @@
 # Posts API — Laravel 12 + Sanctum
 
-A RESTful API for managing posts with token-based authentication, built with Laravel 11 and Laravel Sanctum. Only authenticated users can create posts, and only the owner of a post can modify or delete it.
+A RESTful API for managing posts with token-based authentication, built with Laravel 12 and Laravel Sanctum. Only authenticated users can create posts, and only the owner of a post can modify or delete it.
 
 ---
 
